@@ -1,0 +1,49 @@
+{
+  "work_start_time": "09:00",
+  "lunch_time": "11:40",
+  "off_work_time": "18:00",
+  "work_hours_only": true,
+  "show_on_startup": true,
+  "align_to_hour": true,
+  "interval_minutes": 60,
+  "animation_seconds": 14,
+  "animation_fps": 120,
+  "bob_amplitude": 7,
+  "gravity_effect_speed": 0.45,
+  "vertical_position": 0.28,
+  "banner_prefix": "现在",
+  "screensaver_loop_delay_seconds": 5,
+  "screensaver_exit_mouse_pixels": 12,
+  "lunch_reminder_enabled": true,
+  "off_work_reminder_enabled": true,
+  "weekend_fireworks_enabled": true,
+  "weekend_fireworks_seconds": 5,
+  "gravity_effect_enabled": true,
+  "palette": [
+    {
+      "body": "#2dd4bf",
+      "wing": "#0f766e",
+      "accent": "#facc15"
+    },
+    {
+      "body": "#fb7185",
+      "wing": "#be123c",
+      "accent": "#a7f3d0"
+    },
+    {
+      "body": "#60a5fa",
+      "wing": "#1d4ed8",
+      "accent": "#fde68a"
+    },
+    {
+      "body": "#f97316",
+      "wing": "#9a3412",
+      "accent": "#bbf7d0"
+    },
+    {
+      "body": "#a78bfa",
+      "wing": "#6d28d9",
+      "accent": "#fef08a"
+    }
+  ]
+}
